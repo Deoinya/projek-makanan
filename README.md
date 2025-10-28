@@ -1,0 +1,1 @@
+pertama ada daftar menu restoran kemudian anda milih menu setelah masukkan nomer yang ada pesan kemudian masukkan jumlah pesanan setelah itu jadilah nota pemesanan yang ada nama makanan nya harga satuan nya dan jumlah nya setelah itu total bayar
