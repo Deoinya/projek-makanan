@@ -8,7 +8,6 @@ public class NotaPemesanan {
                 new Makanan("Mie Ayam",    12000),
                 new Makanan("Ayam Geprek", 18000),
                 new Makanan("Es Teh",      5000),
-                new Makanan("Kopi Hitam",  8000)
         };
 
         System.out.println("=== Daftar Menu Restoran ===");
